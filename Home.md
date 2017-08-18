@@ -5,6 +5,7 @@ welcome to where map!
 
  npm install -g jake
 
- npm install (or npm install -g --registry=http://registry.npm.taobao.org)
+ npm install (or npm install -g --registry=http://registry.npm.taobao.org
+              or npm install -g cnpm --registry=https://registry.npm.taobao.org used 'cnpm' instand of 'npm')
 
  jake build 
